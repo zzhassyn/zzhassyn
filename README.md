@@ -17,16 +17,6 @@ Backend & AI Engineer based in **Astana, Kazakhstan**. I build production backen
   <img src="./assets/highlights.svg" alt="Engineering Highlights" width="100%" />
 </p>
 
-### Featured Projects
-
-| Project | Stack | Key Engineering Results | Links |
-| --- | --- | --- | --- |
-| **[LeafGuard AI](https://github.com/zzhassyn/leafguard-ai)** | `Python` `FastAPI` `LightGBM` `TabICL` `Qwen2.5-3B GGUF` | On-premise 7-day predictive maintenance: **0.87452 Risk AP**, **0.99185 Macro-F1** (6/844 errors), **40/40** RU/KZ Numeric Guardrail, **63 ms** dossier load, **242 pytest** tests | [Live Demo](https://zzhassyn.github.io/leafguard-ai/) · [Code](https://github.com/zzhassyn/leafguard-ai) |
-| **[Todo App](https://github.com/zzhassyn/todo-app)** | `Go` `go-chi` `pgx/v5` `PostgreSQL` `React 19` `Docker` | Clean Architecture & FDD, JWT HTTP-only refresh rotation, PostgreSQL full-text search (`tsvector`/GIN), cron recurring jobs, Nginx + GitHub Actions CI | [Code](https://github.com/zzhassyn/todo-app) |
-| **[inVision U](https://github.com/zzhassyn/invisionu-ai-indrive)** | `Go` `Gemini 2.5 Flash` `Aiogram` `Next.js` | Parallel multimodal AI inference with Go goroutines/channels (**-60% latency**), mutex/WaitGroup state management, Telegram + web pipeline · *inDrive Finalist* | [Code](https://github.com/zzhassyn/invisionu-ai-indrive) |
-| **[board](https://github.com/zzhassyn/board)** | `Go stdlib` `PostgreSQL` | Anonymous imageboard backend built with zero frameworks (Hexagonal Architecture / Ports & Adapters) for isolated testing and modularity | [Code](https://github.com/zzhassyn/board) |
-| **[GovTech Camp](https://github.com/zzhassyn/govtech_case1)** | `Python` `Backend` `AI` | Working govtech prototype built on partner organization data during a 12-week incubation program (*Decentrathon 5.0 Semifinalist*, Ministry of AI & inDrive) | [Code](https://github.com/zzhassyn/govtech_case1) |
-
 ### Technical Stack
 
 | Layer | Technologies |
