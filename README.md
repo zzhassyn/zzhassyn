@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zhassyn-zhalynuly/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-zhassyn--zhalynuly-18181B?style=flat-square&logo=linkedin&logoColor=14B8A6"></a>
-  <a href="mailto:zhasynz05@mail.ru"><img alt="Email" src="https://img.shields.io/badge/Email-zhasynz05%40mail.ru-18181B?style=flat-square&logo=gmail&logoColor=14B8A6"></a>
+  <a href="mailto:zzhalynuly00@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-zzhalynuly00%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=14B8A6"></a>
   <a href="https://zzhassyn.github.io/leafguard-ai/"><img alt="LeafGuard Live Demo" src="https://img.shields.io/badge/Live_Demo-LeafGuard_AI-0F766E?style=flat-square"></a>
 </p>
 

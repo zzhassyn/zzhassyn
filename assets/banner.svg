@@ -1,59 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181B" stroke-width="1"/>
     </pattern>
     <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#14B8A6"/>
-      <stop offset="38%" stop-color="#0F766E"/>
+      <stop offset="35%" stop-color="#0F766E"/>
       <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeMask" x1="780" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
 
   <!-- Base surface -->
-  <rect width="1200" height="280" rx="12" fill="#09090B"/>
-  <rect width="1200" height="280" rx="12" fill="url(#grid)" opacity="0.85"/>
-  <rect x="0.5" y="0.5" width="1199" height="279" rx="11.5" stroke="#27272A"/>
+  <rect width="1200" height="210" rx="12" fill="#09090B"/>
+  <rect width="1200" height="210" rx="12" fill="url(#grid)" opacity="0.85"/>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="11.5" stroke="#27272A"/>
 
   <!-- Top architectural teal hairline -->
   <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#accentLine)"/>
 
-  <!-- Right-side subtle geometric telemetry motif -->
-  <g opacity="0.9">
-    <rect x="858" y="52" width="296" height="176" rx="8" fill="#111114" stroke="#27272A"/>
-    <text x="880" y="80" fill="#71717A" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PROFILE // SYSTEM.SPEC</text>
-    <line x1="858" y1="94" x2="1154" y2="94" stroke="#27272A"/>
-
-    <text x="880" y="124" fill="#71717A" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">role</text>
-    <text x="972" y="124" fill="#FAFAFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">Backend &amp; AI Eng</text>
-
-    <text x="880" y="152" fill="#71717A" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">stack</text>
-    <text x="972" y="152" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">Go · Python · SQL</text>
-
-    <text x="880" y="180" fill="#71717A" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">ai_ops</text>
-    <text x="972" y="180" fill="#FAFAFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">GBDT · Local LLMs</text>
-
-    <text x="880" y="208" fill="#71717A" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">base</text>
-    <text x="972" y="208" fill="#A1A1AA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12">Astana, KZ (UTC+5)</text>
+  <!-- Minimal geometric accent on right (no duplicate text) -->
+  <g stroke="url(#fadeMask)" stroke-width="1.2">
+    <line x1="880" y1="42" x2="1146" y2="42"/>
+    <line x1="920" y1="78" x2="1146" y2="78"/>
+    <line x1="960" y1="114" x2="1146" y2="114"/>
+    <line x1="1000" y1="150" x2="1146" y2="150"/>
+    <circle cx="880" cy="42" r="3.5" fill="#14B8A6" stroke="none"/>
+    <circle cx="920" cy="78" r="2.5" fill="#52525B" stroke="none"/>
+    <circle cx="960" cy="114" r="2.5" fill="#52525B" stroke="none"/>
+    <circle cx="1000" cy="150" r="2.5" fill="#3F3F46" stroke="none"/>
   </g>
 
-  <!-- Left identity block -->
-  <text x="54" y="76" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.8">ASTANA, KAZAKHSTAN  ·  ALEM SCHOOL  ·  AITU</text>
-  <text x="52" y="136" fill="#FAFAFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Zhassyn Zhalynuly</text>
-  <text x="54" y="176" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Backend &amp; AI Engineer — shipping Go, Python &amp; on-premise ML systems</text>
-
-  <!-- Bottom crisp pill tags -->
-  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">
-    <rect x="54" y="206" width="106" height="30" rx="5" fill="#141417" stroke="#27272A"/>
-    <text x="107" y="225" text-anchor="middle" fill="#FAFAFA">Go · chi</text>
-
-    <rect x="170" y="206" width="154" height="30" rx="5" fill="#141417" stroke="#27272A"/>
-    <text x="247" y="225" text-anchor="middle" fill="#FAFAFA">Python · FastAPI</text>
-
-    <rect x="334" y="206" width="124" height="30" rx="5" fill="#141417" stroke="#27272A"/>
-    <text x="396" y="225" text-anchor="middle" fill="#FAFAFA">PostgreSQL</text>
-
-    <rect x="468" y="206" width="166" height="30" rx="5" fill="#0F2927" stroke="#0F766E"/>
-    <text x="551" y="225" text-anchor="middle" fill="#14B8A6">ML · Local LLMs</text>
-  </g>
+  <!-- Identity block -->
+  <text x="56" y="66" fill="#14B8A6" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ASTANA, KAZAKHSTAN</text>
+  <text x="54" y="124" fill="#FAFAFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Zhassyn Zhalynuly</text>
+  <text x="56" y="164" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Backend &amp; AI Engineer — Go, Python &amp; Applied ML</text>
 </svg>
